@@ -102,5 +102,5 @@ Each script's letter mapping lives in [`Uccen.SvelteApp/src/transliterationMappi
 
 [^1]: PWA: Progressive web app.
 [^2]: Chrome/Edge: click the *Install* icon in the address bar. iPhone/iPad (Safari): Share → *Add to Home Screen*. Android (Chrome): menu ⋮ → *Add to Home screen* / *Install app*.
-[^3]: I did not have access to the 1962 edition, but to the reissued version of Tassadit YACINE (1999). Examples: • aț-țneṭleḍ (Tassadit Yacine) → ad tneṭleḍ • ț-țameqwrant (ț-țameqʷrant) → d tameqrant • a k-ččeɣ → ad k-ččeɣ • awal n-wuccen → awal n wuccen • tebbwi → tewwi. Sometimes I've taken the liberty to change some weird notations such as: • tiɣeggʷa → tiɣugga • yettembiẓẓiḍ → yettmiẓẓid.
+[^3]: I did not have access to the 1962 edition, but to the reissued version of Tassadit YACINE (1999). Examples: • aț-țneṭleḍ (Tassadit Yacine) → ad tneṭleḍ • ț-țameqwrant (ț-țameqʷrant) → d tameqrant • a k-ččeɣ → ad k-ččeɣ • awal n-wuccen → awal n wuccen • tebbwi → tewwi. Sometimes I've taken the liberty to change some weird notations such as: • yettembiẓẓiḍ → yettmiẓẓid.
 [^4]: With the exception of Tifinagh, script mappings are arbitrary and unstandardized.

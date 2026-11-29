@@ -12,7 +12,7 @@ using System.Text.Unicode;
 //PptxHelper.ForceRtl(GetFullPathWithinProject("uccen.arb.pptx"));
 //return;
 
-TaleXt.Date = new DateTime(2026, 11, 27);
+TaleXt.Date = new DateTime(2026, 11, 29);
 
 // Child mode, started by GeneratePdfsInParallel: generate a single PDF edition in this process.
 if (args is ["--pdf", var editionKey])
